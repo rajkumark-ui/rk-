@@ -1,0 +1,8 @@
+{
+  "name": "Mango Disease Detector",
+  "description": "Upload mango images to detect diseases and receive expert guidance on identification and effective treatment solutions for healthy crops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
